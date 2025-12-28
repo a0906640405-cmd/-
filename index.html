@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>魏丞劭 | 護理專業生涯發展</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #FAF8F5; color: #4A3F35; font-family: sans-serif; }
+        .nav-active { border-bottom: 2px solid #8C6A42; color: #8C6A42; }
+        .tab-content { display: none; }
+        .active { display: block; animation: fadeIn 0.5s ease; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .info-card { background: white; border: 1px solid #E5E1DA; transition: all 0.3s; }
+        .btn-link { background-color: #8C6A42; color: white; transition: background-color 0.2s; display: block; text-align: center; }
+        .btn-link:hover { background-color: #6F5435; }
+    </style>
+</head>
+<body>
+
+    <nav class="bg-white border-b border-stone-200 sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex justify-center space-x-8 md:space-x-12 items-center text-sm md:text-base">
+            <button onclick="showTab('home')" id="btn-home" class="nav-link nav-active font-medium pb-1">主頁</button>
+            <button onclick="showTab('personal')" id="btn-personal" class="nav-link font-medium pb-1">個人</button>
+            <button onclick="showTab('education')" id="btn-education" class="nav-link font-medium pb-1">進修</button>
+            <button onclick="showTab('career')" id="btn-career" class="nav-link font-medium pb-1">出路</button>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-6 py-20 text-center">
+        
+        <section id="home" class="tab-content active">
+            <h1 class="text-4xl font-bold tracking-tight">護理專業生涯發展</h1>
+        </section>
+
+        <section id="personal" class="tab-content">
+            <div class="mb-10 flex flex-col items-center">
+                <img src="https://image.pollinations.ai/prompt/cute%20fox%20nurse%20avatar,%20warm%20minimalist%20style" 
+                     alt="頭像" 
+                     class="w-32 h-32 rounded-full shadow-sm mb-4 object-cover">
+                <h2 class="text-3xl font-medium">魏丞劭</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left max-w-3xl mx-auto">
+                <div class="info-card p-8 rounded-3xl">
+                    <h3 class="font-bold text-xl mb-4 text-[#8C6A42]">關於我</h3>
+                    <p class="text-stone-500 leading-relaxed text-sm">
+                        （這裡可以填寫你的背景、護理理念或為什麼對生涯發展感興趣的初衷。）
+                    </p>
+                </div>
+
+                <div class="info-card p-8 rounded-3xl">
+                    <h3 class="font-bold text-xl mb-4 text-[#8C6A42]">專業專長</h3>
+                    <ul class="text-stone-500 space-y-2 text-sm">
+                        <li>✦ 臨床護理照護</li>
+                        <li>✦ 生成式 AI 應用</li>
+                        <li>✦ 數位網頁設計</li>
+                        <li>✦ 智慧醫療研究</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="tab-content">
+            <h2 class="text-2xl font-bold mb-10">進修領域</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto text-left">
+                <div class="info-card p-8 rounded-2xl flex flex-col justify-between">
+                    <div><h3 class="font-bold text-xl mb-3 text-[#8C6A42]">台灣大學研究所</h3><p class="text-sm text-stone-500 mb-6">查看最新的招生簡章與報考資訊。</p></div>
+                    <a href="https://exam.aca.ntu.edu.tw/grab/Brochure/detail.aspx" target="_blank" class="btn-link py-2 px-4 rounded-lg text-sm font-medium">查看簡章網站</a>
+                </div>
+                <div class="info-card p-8 rounded-2xl flex flex-col justify-between">
+                    <div><h3 class="font-bold text-xl mb-3 text-[#8C6A42]">陽明交通大學研究所</h3><p class="text-sm text-stone-500 mb-6">獲取招生訊息，掌握醫學與科技結合的先機。</p></div>
+                    <a href="https://exam.nycu.edu.tw/ma-me.php" target="_blank" class="btn-link py-2 px-4 rounded-lg text-sm font-medium">進入招生網站</a>
+                </div>
+                <div class="info-card p-8 rounded-2xl flex flex-col justify-between">
+                    <div><h3 class="font-bold text-xl mb-3 text-[#8C6A42]">高雄醫學大學研究所</h3><p class="text-sm text-stone-500 mb-6">了解南部醫學重鎮報考流程。</p></div>
+                    <a href="https://enr.kmu.edu.tw" target="_blank" class="btn-link py-2 px-4 rounded-lg text-sm font-medium">開啟招生入口</a>
+                </div>
+                <div class="info-card p-8 rounded-2xl flex flex-col justify-between">
+                    <div><h3 class="font-bold text-xl mb-3 text-[#8C6A42]">中山醫學大學研究所</h3><p class="text-sm text-stone-500 mb-6">掌握中部核心醫學大學招生動態。</p></div>
+                    <a href="https://recruit.csmu.edu.tw/p/405-1019-68546,c133.php?Lang=zh-tw" target="_blank" class="btn-link py-2 px-4 rounded-lg text-sm font-medium">查看招生資訊</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="career" class="tab-content">
+            <h2 class="text-2xl font-bold mb-6">未來出路</h2>
+            <div class="max-w-md mx-auto text-stone-500"><p>職業發展規劃編輯中...</p></div>
+        </section>
+
+    </main>
+
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.nav-link').forEach(link => link.classList.remove('nav-active'));
+            document.getElementById(tabId).classList.add('active');
+            document.getElementById('btn-' + tabId).classList.add('nav-active');
+        }
+    </script>
+</body>
+</html>
